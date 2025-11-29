@@ -1,4 +1,4 @@
-pragma solidity >=0.4.22 <0.7.0;
+pragma solidity ^0.8.20;
 /**
  * @title Hospital Registration
  * @dev Store & retreive Hospital details 
@@ -21,7 +21,7 @@ contract Hospital  {
      
       
     
-      constructor() public {
+      constructor() {
           owner = msg.sender;
       }
       

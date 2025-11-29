@@ -16,5 +16,8 @@
   "bugs": {
     "url": "https://github.com/mayurrkukreja/buggyBytes---TSEC-Hacks-2022/issues"
   },
-  "homepage": "https://github.com/mayurrkukreja/buggyBytes---TSEC-Hacks-2022#readme"
+  "homepage": "https://github.com/mayurrkukreja/buggyBytes---TSEC-Hacks-2022#readme",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0"
+  }
 }

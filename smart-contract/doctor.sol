@@ -1,4 +1,4 @@
-pragma solidity >=0.4.22 <0.7.0;
+pragma solidity ^0.8.20;
 /**
  * @title Medical records
  * @dev Store & retreive Doctor details 
@@ -21,8 +21,8 @@ contract Doctor {
      address owner;
      
    
-      constructor()  public {
-          owner = 0xE6005Cc724c2d44F0aF23d663017a7E375DD7F35; //Address of Hospital
+      constructor() {
+          owner = msg.sender; //Address of Hospital (deployer)
       }
       
      // modifier to give access only to hospital
